@@ -168,7 +168,8 @@ export const typeDescriptions: Record<string, TypeInfo> = {
     nickname: "The Spontaneous Entertainer",
     vibe: "is the party, not just at it",
     accent: "blush",
-    image: "https://commons.wikimedia.org/wiki/Special:FilePath/French_Bulldog.jpg?width=330",
+    image:
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/2008-07-28_Dog_at_Frolick_Field.jpg/500px-2008-07-28_Dog_at_Frolick_Field.jpg",
     description:
       "You turn a boring errand into the best part of someone's day without even trying. Life's more fun with you in the room and you know it.",
   },
